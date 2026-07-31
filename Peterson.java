@@ -24,8 +24,8 @@ class Peterson implements Lock
     }
 
     //implementing the algorithm
-    boolean[] flag = new boolean[2];
-    int victim;
+    volatile boolean[] flag = new boolean[2];
+    volatile int  victim;
 
     @Override
     public void lock()
