@@ -2,7 +2,7 @@ import java.io.*;
 
 class TwoThreads implements Runnable{
     private Lock thelock;
-    private static volatile int counter = 0;
+    private static int counter = 0;
     TwoThreads(Lock l){
         this.thelock = l;
     }
@@ -41,3 +41,4 @@ public class LockTwo implements Lock{
     }
 
 }
+
