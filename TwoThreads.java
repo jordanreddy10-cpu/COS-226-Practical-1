@@ -1,3 +1,5 @@
+//definition of a class that implements runnable
+//This allows for the creation of a runnable object which will be passed as a paramenter into a Thread instance
 public class TwoThreads implements Runnable{
     private Lock thelock;
     private static int counter = 0;
