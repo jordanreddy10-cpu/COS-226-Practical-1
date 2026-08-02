@@ -1,5 +1,8 @@
 import java.io.*;
 
+
+//defining a class that implements runnable which will be used to 
+//create a runnable object that will be passed as a parameter for an instance of the Thread class
 class TwoThreads implements Runnable{
     private Lock thelock;
     private static int counter = 0;
@@ -7,7 +10,7 @@ class TwoThreads implements Runnable{
         this.thelock = l;
     }
 
-    public void run(){//when the thread gets goin
+    public void run(){//runs when .start() is called on a Thread instance
         for (int i = 0; i < 10; i++) {
         thelock.lock();
         
@@ -25,6 +28,7 @@ class TwoThreads implements Runnable{
     }
 }
 
+//implementation of LockTwo 
 public class LockTwo implements Lock{
     private volatile long victim;
 
