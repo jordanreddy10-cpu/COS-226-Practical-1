@@ -1,3 +1,4 @@
+//implementation of LockTwo
 public class LockTwo implements Lock{
     private volatile long victim;
 
