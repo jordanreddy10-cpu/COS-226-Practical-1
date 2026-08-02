@@ -1,14 +1,28 @@
 public class Main {
     public static void main(String[] args) {
-        LockTwo testlock = new LockTwo();
-        TwoThreads x = new TwoThreads(testlock);
-        TwoThreads y = new TwoThreads(testlock);
+        Lock lock = new LockOne();
+        //Lock lock = new LockTwo();
+        //Lock lock = new Peterson();
 
+        //execute(lock);
+        execute(lock);
+    }
+
+
+    public static void execute(Lock lock){
+        Lock test = lock;
+        TwoThreads x = new TwoThreads(test);
+        TwoThreads y = new TwoThreads(test);
         Thread t1 = new Thread(x);
         Thread t2 = new Thread(y);
 
         t1.start();
         t2.start();
-    }
+
+}
     
 }
+
+
+
+
