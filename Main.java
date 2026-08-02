@@ -1,11 +1,11 @@
 public class Main {
     public static void main(String[] args) {
-        //Lock lockOne = new LockOne()
-        //Lock lockTwo = new LockTwo();
-        Lock lockP = new Peterson();
+        Lock lock = new LockOne();
+        //Lock lock = new LockTwo();
+        //Lock lock = new Peterson();
 
         //execute(lock);
-        execute(lockP);
+        execute(lock);
     }
 
 
